@@ -2,79 +2,86 @@
 
 ### Senior Data Scientist | Machine Learning | NLP | Predictive Analytics | Business Intelligence
 
-**Building practical, explainable and production-oriented AI/ML solutions for business problems.**
+**Building practical, business-focused data science solutions from data preparation through modeling, evaluation and application delivery.**
 
-I work across the complete data science lifecycle — from data quality, exploratory analysis and feature engineering to predictive modeling, explainability, business insights and deployment.
+My portfolio is designed around the capabilities repeatedly requested in Senior Data Scientist, Machine Learning, NLP, Recommendation and Analytics roles: **Python, SQL, end-to-end machine learning, customer analytics, NLP, recommendation systems, data quality, BI, API-based applications and production-oriented workflows.**
 
 ---
 
 ## 🧠 Core Expertise
 
-| Area | Expertise |
+| Area | Portfolio Evidence |
 |---|---|
-| **Machine Learning** | Classification, Regression, Clustering, Ensemble Models, Model Evaluation |
-| **Predictive Analytics** | Propensity Modeling, Lead Scoring, Customer Analytics, Forecasting |
-| **NLP** | Text Classification, TF-IDF, Sentiment Analysis, Feature Engineering |
-| **Recommendation** | Content-Based Ranking, Similarity Search, Top-K Recommendations |
-| **Marketing Analytics** | Attribution, Adstock, Saturation, ROI/ROAS, Budget Optimization |
-| **Business Intelligence** | Power BI, DAX, KPI Design, Data Modeling, Dashboarding |
-| **ML Engineering** | Python, Git, Testing, APIs, Docker, CI/CD, Production Workflows |
+| **Machine Learning** | Classification, predictive modeling, feature engineering, model evaluation |
+| **Customer Analytics** | Propensity modeling, lead scoring, customer behavior analysis |
+| **NLP** | Text preprocessing, TF-IDF, sentiment classification, error analysis |
+| **Recommendation** | Content-based ranking, similarity scoring, Top-K recommendations |
+| **Marketing Analytics** | Attribution, adstock, saturation, ROI/ROAS analysis |
+| **Data Quality** | Schema checks, missingness, duplicates, validation and profiling |
+| **Business Intelligence** | Power BI, DAX, KPI design, semantic modeling, dashboarding |
+| **Engineering** | Python applications, Flask, Git/GitHub, testing and reproducible workflows |
 
-## 🛠️ Technology Stack
+## 🛠️ Verified Technology Stack
 
-**Languages:** Python • SQL • DAX
+**Languages:** Python • SQL
 
-**Data & ML:** Pandas • NumPy • Scikit-learn • XGBoost • Statsmodels • NLTK • spaCy • Gensim
+**Data / ML:** Pandas • NumPy • scikit-learn • Classical Machine Learning
 
-**Visualization & BI:** Matplotlib • Seaborn • Power BI
+**NLP:** TF-IDF • Text Classification • Sentiment Analysis
 
-**Engineering:** Git • GitHub Actions • Docker • FastAPI • Streamlit • PyTest
+**Data Stores:** MongoDB
 
-**ML Practices:** Feature Engineering • Cross-Validation • Hyperparameter Optimization • Explainable AI • Model Monitoring
+**BI:** Power BI • DAX
+
+**Application / Deployment:** Flask • AWS EC2
+
+**Engineering:** Git • GitHub • PyTest • Reproducible project structure
+
+> Technologies listed here are intentionally limited to the stack represented in the resume/project context; no unverified tools are claimed as professional experience.
 
 ---
 
 ## ⭐ Featured Portfolio
 
 ### 🏦 Customer Term Deposit Prediction
-End-to-end banking propensity modeling to identify high-potential customers for term-deposit campaigns.
+End-to-end banking propensity modeling for identifying and ranking high-potential customers for term-deposit campaigns.
 
-**Classification • XGBoost • Lead Scoring • SHAP • Probability Modeling**
+**Classification • Propensity Modeling • Lead Scoring • Probability Ranking • Business Decisioning**
 
 🔗 https://github.com/kirangtayde/customer-term-deposit-prediction
 
 ### 📣 Marketing Attribution & Adstock Modeling
-Marketing analytics workflow covering media carryover, saturation, attribution, ROI/ROAS and budget scenarios.
+Marketing analytics workflow covering media carryover, saturation, attribution, ROI/ROAS and budget-response scenarios.
 
-**Marketing Mix Modeling • Adstock • Saturation • Attribution • Budget Optimization**
+**Marketing Analytics • Adstock • Saturation • Attribution • Time-Series Thinking**
 
 🔗 https://github.com/kirangtayde/marketing-attribution-adstock
 
 ### 🩺 Data Doctor Application
-Data-quality and diagnostic application designed to identify schema, missing-value, duplicate and validation issues.
+Reusable data-quality workflow for profiling datasets and detecting schema, missing-value, duplicate and validation issues before analytics or ML.
 
-**Data Quality • Validation • Python • Testing • Enterprise Analytics**
+**Data Quality • Validation • Python • Testing • Analytics Engineering**
 
 🔗 https://github.com/kirangtayde/data-doctor-application
 
 ### 💬 Customer Review Sentiment Analysis
-NLP pipeline for converting customer review text into sentiment classifications and actionable customer-experience insights.
+NLP workflow that converts customer review text into sentiment predictions and customer-experience insights.
 
-**NLP • TF-IDF • Classification • Sentiment Analysis • Error Analysis**
+**NLP • TF-IDF • Text Classification • Error Analysis**
 
 🔗 https://github.com/kirangtayde/customer-review-sentiment-analysis
 
 ### 🎯 Recommendation System
-Reusable content-based recommendation engine using TF-IDF and cosine similarity with validation and unit testing.
+Reusable content-based recommendation engine using TF-IDF, cosine similarity and Top-K ranking.
 
-**Recommendation Systems • NLP • Similarity Search • Ranking • Top-K**
+**Recommendation Systems • NLP • Similarity Search • Ranking**
 
 🔗 https://github.com/kirangtayde/recommendation-system
 
 ### 📊 Power BI Dashboarding & Client Onboarding
-Business intelligence portfolio project covering KPI design, semantic modeling, DAX, dashboard UX and client onboarding.
+Business intelligence workflow covering requirements, data preparation, semantic modeling, DAX KPI design, dashboard validation and onboarding.
 
-**Power BI • DAX • Data Modeling • KPI Analytics • BI Governance**
+**Power BI • DAX • Data Modeling • KPI Analytics • Stakeholder Requirements**
 
 🔗 https://github.com/kirangtayde/powerbi-dashboarding
 
@@ -85,55 +92,50 @@ Business intelligence portfolio project covering KPI design, semantic modeling, 
 ```text
 Business Problem
        ↓
-Data Understanding
+Data Understanding & SQL / Data Preparation
        ↓
 Data Quality & Validation
        ↓
 EDA & Feature Engineering
        ↓
-Statistical / ML Modeling
+Model Development
        ↓
-Evaluation & Explainability
+Evaluation & Error Analysis
        ↓
-Business Insights
+Explainable Business Insights
        ↓
-Deployment & Monitoring
+Application / API Delivery
+       ↓
+Production-Oriented Workflow
 ```
 
-## 🎯 Professional Focus
+## 🎯 Target Role Alignment
 
-My current portfolio focus is on **production-oriented AI/ML and analytics solutions** that connect technical modeling with measurable business outcomes.
+This portfolio is intentionally positioned for:
 
-Key areas include:
+- Senior Data Scientist
+- Data Scientist
+- Machine Learning / Applied ML
+- NLP / Text Analytics
+- Recommendation Systems
+- Customer / Marketing Analytics
+- Predictive Analytics
+- Business Intelligence / Analytics
 
-- Customer analytics & propensity modeling
-- Marketing optimization & attribution
-- NLP and customer-experience analytics
-- Recommendation systems
-- Business intelligence & decision support
-- Explainable and responsible machine learning
-- Reproducible ML engineering workflows
+The strongest business themes are **BFSI customer propensity and lead scoring, customer analytics, marketing attribution, NLP sentiment, recommendation and decision-support BI**.
 
 ## 📈 What I Value in ML Projects
 
-> **Accuracy is important — but a strong ML solution must also be explainable, reproducible, maintainable and useful for real decisions.**
+> **A strong ML solution should be accurate, explainable, reproducible and useful for a real business decision.**
 
-I therefore emphasize:
-
-**Business Value → Data Quality → Robust Modeling → Explainability → Reproducibility → Deployment**
+**Business Value → Data Quality → Robust Modeling → Evaluation → Explainability → Delivery**
 
 ---
-
-## 📂 Portfolio Structure
-
-This GitHub profile is organized around practical projects rather than isolated notebooks. Each major project is intended to demonstrate a complete workflow, including documentation, reusable code, testing and a path toward productionization.
 
 ## 📫 Connect
 
 - **GitHub:** https://github.com/kirangtayde
 - **Email:** taydekiran22@gmail.com
-
----
 
 ### © Kiran Tayde
 **Senior Data Scientist | Machine Learning | NLP | Predictive Analytics | Business Intelligence**
